@@ -139,11 +139,11 @@ for server-side validation.
   `VITE_CONTACT_ENDPOINT`.
 - **Analytics:** no data is collected until `VITE_ANALYTICS_DOMAIN` is set.
 - **Unverified content:** certifications and client outcome metrics are deliberately
-  absent. Homepage brand references are grouped as client engagements, products and
-  technology platforms, each with a stated relationship in
-  `src/content/brandReferences.ts`. Team member names and photographs are not
-  published; the About page presents only the aggregate combined-experience figure,
-  set by the company in `src/content/company.ts`. The retired `/team` and
+  absent. Homepage brand references are a single list in
+  `src/content/brandReferences.ts`, which states the relationships at a high level;
+  formal partner or client status is not implied. Team member names and photographs
+  are not published; the About page presents only the aggregate combined-experience
+  figure, set by the company in `src/content/company.ts`. The retired `/team` and
   `/case-studies` paths redirect to `/about` and `/engineering-scenarios`.
   Team photographs are retained in `src/assets/team/` (not served).
 - **OG image:** `public/assets/brand/tunnels-share.jpg` is an abstract brand visual
