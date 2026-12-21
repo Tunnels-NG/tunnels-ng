@@ -2,8 +2,8 @@ import Action from "@/components/site/Action";
 import SystemDiagram from "@/components/site/SystemDiagram";
 
 const facts = [
-  { label: "Divisions", value: "Five, under one engineering standard" },
-  { label: "Engagement", value: "Defined project · Embedded team · Advisory" },
+  { label: "Capabilities", value: "Three primary, two supporting · One engineering standard" },
+  { label: "Engagement", value: "Defined project · Managed service · Strategic partnership" },
 ];
 
 export default function Hero() {
@@ -17,17 +17,16 @@ export default function Hero() {
           <div className="lg:col-span-7">
             <div className="hero-rise mb-8 flex items-center gap-3">
               <span className="h-1.5 w-1.5 bg-tunnels-red" aria-hidden="true" />
-              <p className="eyebrow">Enterprise technology &amp; engineering</p>
+              <p className="eyebrow">Global technology &amp; engineering</p>
             </div>
 
             <h1 className="display-xl hero-rise max-w-[15ch]" style={{ animationDelay: "90ms" }}>
-              Engineering the systems behind business transformation<span className="text-tunnels-red">.</span>
+              Engineering the future of intelligent systems<span className="text-tunnels-red">.</span>
             </h1>
 
             <p className="lede hero-rise mt-8 max-w-xl" style={{ animationDelay: "180ms" }}>
-              From intelligent systems and enterprise software to cloud infrastructure and technology
-              modernisation, Tunnels helps organisations solve complex engineering challenges and build
-              technology that works at scale.
+              Tunnels Global engineers enterprise software, intelligent systems, cloud infrastructure and
+              advanced technology solutions for organisations whose operations depend on complex technology.
             </p>
 
             <div className="hero-rise mt-9 flex flex-col gap-3 sm:flex-row" style={{ animationDelay: "270ms" }}>
@@ -35,7 +34,7 @@ export default function Hero() {
                 Discuss a Project
               </Action>
               <Action to="/services" variant="outline">
-                Explore Our Capabilities
+                Explore our capabilities
               </Action>
             </div>
 

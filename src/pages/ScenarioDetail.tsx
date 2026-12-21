@@ -7,6 +7,7 @@ import ScenarioDiagram from "@/components/site/ScenarioDiagram";
 import { getScenario, scenarios } from "@/content/scenarios";
 import { getService } from "@/content/services";
 import { getSolution } from "@/content/solutions";
+import { SITE } from "@/lib/site";
 import NotFound from "./NotFound";
 
 export default function ScenarioDetail() {
@@ -38,11 +39,11 @@ export default function ScenarioDetail() {
             "@type": "WebPage",
             name: scenario.title,
             description: scenario.metaDescription,
-            url: `https://tunnelsng.com/engineering-scenarios/${scenario.slug}`,
+            url: `${SITE.url}/engineering-scenarios/${scenario.slug}`,
             isPartOf: {
               "@type": "CollectionPage",
               name: "Engineering Challenges",
-              url: "https://tunnelsng.com/engineering-scenarios",
+              url: `${SITE.url}/engineering-scenarios`,
             },
             about: {
               "@type": "Thing",
@@ -88,8 +89,9 @@ export default function ScenarioDetail() {
               )}
             </dl>
             <p className="mt-6 border-t border-line pt-4 text-[12px] leading-relaxed text-grey">
-              Illustrative engineering scenario. It describes how we would approach this class of problem;
-              it is not a completed client engagement, and no client identity, data or result is disclosed.
+              Illustrative engineering challenge. It describes how we take this class of problem apart: the
+              context, constraints, decisions and trade-offs. It is not a completed client engagement, and no
+              client identity, data or result is disclosed.
             </p>
             <div className="mt-6">
               <Action to="/contact" variant="solid" withArrow>
@@ -166,7 +168,7 @@ export default function ScenarioDetail() {
           <div className="grid gap-6 border-t border-line-dark pt-6 md:grid-cols-12">
             <div className="md:col-span-4">
               <p className="eyebrow text-paper/40">Our engineering approach</p>
-              <h2 className="display-md mt-4 text-paper">How we would investigate, design and deliver.</h2>
+              <h2 className="display-md mt-4 text-paper">How we investigate, design and deliver.</h2>
             </div>
             <p className="max-w-lg text-sm leading-relaxed text-paper/50 md:col-span-6 md:col-start-7 md:pt-2">
               Six stages, each producing something the next stage depends on. The decisions listed are the

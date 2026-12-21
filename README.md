@@ -1,7 +1,8 @@
 # Tunnels Global — corporate website
 
-Production website for **Tunnels Global (TunnelsNG)**: enterprise technology, software
-engineering, intelligent systems, cloud infrastructure and technology transformation.
+Production website for **Tunnels Global**: a global technology and engineering company.
+We engineer enterprise software, intelligent systems, cloud infrastructure and advanced
+technology solutions.
 
 Built with Vite, React 18, TypeScript, Tailwind CSS and React Router. Content is
 data-driven from `src/content/`, so new services, solutions and insights are added
@@ -71,19 +72,19 @@ All are optional at build time; the site runs without them and degrades honestly
 
 | Variable | Purpose | Required |
 | --- | --- | --- |
-| `VITE_SITE_URL` | Canonical origin used for canonical URLs, OG tags and structured data. Defaults to `https://tunnelsng.com`. | Recommended |
+| `VITE_SITE_URL` | Canonical origin used for canonical URLs, OG tags and structured data. Defaults to `https://tunnelsglobal.com`. | Recommended |
 | `VITE_CONTACT_ENDPOINT` | HTTPS endpoint that accepts the enquiry JSON POST. Without it the form shows a clear "not configured" notice and offers a prefilled email fallback. | For live enquiries |
-| `VITE_CONTACT_EMAIL` | Public enquiry address. Defaults to `hello@tunnelsng.com` — **confirm before launch**. | Recommended |
+| `VITE_CONTACT_EMAIL` | Public enquiry address. Defaults to `hello@tunnelsglobal.com` — **confirm the mailbox is configured before launch**. | Recommended |
 | `VITE_ANALYTICS_DOMAIN` | Analytics site domain. When set, the analytics script is loaded and events are tracked. | Optional |
 | `VITE_ANALYTICS_SCRIPT` | Alternative analytics script URL. Defaults to Plausible. | Optional |
 
 Create `.env.local` in the project root (never commit it):
 
 ```
-VITE_SITE_URL=https://tunnelsng.com
-VITE_CONTACT_EMAIL=hello@tunnelsng.com
+VITE_SITE_URL=https://tunnelsglobal.com
+VITE_CONTACT_EMAIL=hello@tunnelsglobal.com
 VITE_CONTACT_ENDPOINT=https://your-form-handler.example.com/enquiry
-VITE_ANALYTICS_DOMAIN=tunnelsng.com
+VITE_ANALYTICS_DOMAIN=tunnelsglobal.com
 ```
 
 ### Contact form payload
@@ -103,7 +104,7 @@ VITE_ANALYTICS_DOMAIN=tunnelsng.com
   "engagement": "Defined project",
   "privacy": true,
   "submittedAt": "2026-11-23T10:00:00.000Z",
-  "source": "https://tunnelsng.com/contact"
+  "source": "https://tunnelsglobal.com/contact"
 }
 ```
 
@@ -137,12 +138,14 @@ for server-side validation.
 - **Form delivery:** no backend is included. Enquiries require
   `VITE_CONTACT_ENDPOINT`.
 - **Analytics:** no data is collected until `VITE_ANALYTICS_DOMAIN` is set.
-- **Unverified content:** client references, certifications
-  and case studies are deliberately absent. Team member names and photographs are
-  not published; the About page presents only the aggregate combined-experience
-  figure, derived from the internal record in `src/content/company.ts`. Team
-  photographs are retained in `src/assets/team/` (not served) for a possible
-  future leadership page.
+- **Unverified content:** certifications and client outcome metrics are deliberately
+  absent. Homepage brand references are grouped as client engagements, products and
+  technology platforms, each with a stated relationship in
+  `src/content/brandReferences.ts`. Team member names and photographs are not
+  published; the About page presents only the aggregate combined-experience figure,
+  set by the company in `src/content/company.ts`. The retired `/team` and
+  `/case-studies` paths redirect to `/about` and `/engineering-scenarios`.
+  Team photographs are retained in `src/assets/team/` (not served).
 - **OG image:** `public/assets/brand/tunnels-share.jpg` is an abstract brand visual
   without text. Replace it with an approved share card if required; the default
   is declared once in `src/lib/head.ts`.

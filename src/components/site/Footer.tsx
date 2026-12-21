@@ -16,8 +16,8 @@ export default function Footer() {
           <div className="lg:col-span-4">
             <LogoLink variant="light" size="md" />
             <p className="mt-6 max-w-xs text-sm leading-relaxed text-paper/60">
-              An enterprise technology and engineering company. We design, build, modernise and operate the
-              systems that complex organisations depend on.
+              A global technology and engineering company. We engineer, develop and operate intelligent
+              systems, software and cloud infrastructure for organisations with complex technology.
             </p>
             <div className="mt-8 space-y-3">
               <a
@@ -119,7 +119,7 @@ export default function Footer() {
             © {year} {SITE.legalName}. All rights reserved.
           </p>
           <p className="font-mono text-[10px] uppercase tracking-[0.16em]">
-            {SITE.operatingName} · Enterprise technology &amp; engineering
+            Global technology &amp; engineering
           </p>
         </div>
       </div>

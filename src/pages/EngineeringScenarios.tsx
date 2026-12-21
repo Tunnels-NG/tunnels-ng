@@ -7,6 +7,7 @@ import CtaBand from "@/components/site/CtaBand";
 import { scenarios } from "@/content/scenarios";
 import { services } from "@/content/services";
 import { getSolution } from "@/content/solutions";
+import { SITE } from "@/lib/site";
 
 type Filter = string | "all";
 
@@ -40,21 +41,21 @@ export default function EngineeringScenarios() {
             "@context": "https://schema.org",
             "@type": "CollectionPage",
             name: "Engineering Challenges",
-            url: "https://tunnelsng.com/engineering-scenarios",
+            url: `${SITE.url}/engineering-scenarios`,
             description:
-              "Problem-led engineering scenarios describing how Tunnels analyses and approaches complex enterprise technology problems.",
-            isPartOf: { "@type": "WebSite", name: "Tunnels Global", url: "https://tunnelsng.com" },
+              "Problem-led engineering challenges describing how Tunnels Global analyses and approaches complex enterprise technology problems.",
+            isPartOf: { "@type": "WebSite", name: SITE.name, url: SITE.url },
             hasPart: scenarios.map((scenario) => ({
               "@type": "WebPage",
               name: scenario.title,
-              url: `https://tunnelsng.com/engineering-scenarios/${scenario.slug}`,
+              url: `${SITE.url}/engineering-scenarios/${scenario.slug}`,
             })),
           },
         ]}
       />
 
       <PageHeader
-        eyebrow="Engineering scenarios"
+        eyebrow="Engineering challenges"
         title="Complex problems. Thoughtful engineering. Measurable outcomes."
         lede="Every organisation encounters technology challenges that demand more than off-the-shelf solutions. From modernising legacy infrastructure to implementing intelligent systems and engineering resilient platforms, we approach complex problems with technical depth, architectural discipline and a clear understanding of business objectives."
         crumbs={[{ label: "Challenges" }]}

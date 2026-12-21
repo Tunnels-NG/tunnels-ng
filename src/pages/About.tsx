@@ -81,8 +81,8 @@ export default function About() {
   return (
     <>
       <SEO
-        title="About Tunnels Global | Company, Engineering Standard and Experience"
-        description={`Tunnels Global is an international technology and engineering company founded in 2018 and registered in Leicester, England. Our history, engineering standard and ${combinedExperienceYears}+ years of combined professional experience.`}
+        title="About Tunnels Global | Company, Engineering Philosophy and Experience"
+        description={`Tunnels Global is a global technology and engineering company founded in 2018. We engineer intelligent systems, enterprise software and cloud infrastructure. Our philosophy, engineering standard and ${combinedExperienceYears}+ years of combined professional experience.`}
         path="/about"
         structuredData={[
           breadcrumbSchema([
@@ -95,11 +95,10 @@ export default function About() {
             name: "About Tunnels Global",
             url: `${SITE.url}/about`,
             description:
-              "Company history, engineering standard and collective experience of Tunnels Global, an international technology and engineering company founded in 2018 and registered in Leicester, England.",
+              "Company history, engineering philosophy and collective experience of Tunnels Global, a global technology and engineering company founded in 2018.",
             mainEntity: {
               "@type": "Organization",
               name: SITE.name,
-              alternateName: SITE.operatingName,
               url: SITE.url,
               foundingDate: SITE.founded,
               address: {
@@ -111,15 +110,15 @@ export default function About() {
                 addressCountry: "GB",
               },
               description:
-                "A multidisciplinary team of technology professionals working across software engineering, enterprise architecture, cloud and platform engineering and product development.",
+                "A global technology and engineering company. A multidisciplinary team of technology professionals working across intelligent systems, software engineering, enterprise architecture, cloud and platform engineering, and product development.",
             },
           },
         ]}
       />
       <PageHeader
-        eyebrow="About Tunnels"
+        eyebrow="About Tunnels Global"
         title="A technology company built around engineering accountability."
-        lede="Tunnels designs and engineers enterprise software, AI-powered systems and cloud platforms for organisations that depend on them, and stays accountable for the systems it builds."
+        lede="Tunnels Global engineers enterprise software, intelligent systems and cloud infrastructure for organisations that depend on them, and stays accountable for the systems it builds and operates."
         crumbs={[{ label: "About" }]}
         aside={
           <dl className="space-y-5 border-l border-line pl-6">
@@ -128,7 +127,7 @@ export default function About() {
               <dd className="mt-1 text-sm text-ink">2018</dd>
             </div>
             <div>
-              <dt className="eyebrow text-[10px]">Team</dt>
+              <dt className="eyebrow text-[10px]">Engineering group</dt>
               <dd className="mt-1 text-sm leading-relaxed text-ink">
                 Multidisciplinary, distributed across locations and time zones
               </dd>
@@ -136,7 +135,7 @@ export default function About() {
             <div>
               <dt className="eyebrow text-[10px]">Engagement</dt>
               <dd className="mt-1 text-sm leading-relaxed text-ink">
-                Defined project · Embedded team · Strategic partnership
+                Defined project · Managed service · Strategic partnership
               </dd>
             </div>
           </dl>
@@ -147,29 +146,37 @@ export default function About() {
       <section className="bg-paper py-16 md:py-24">
         <div className="shell grid gap-10 lg:grid-cols-12 lg:gap-12">
           <div className="lg:col-span-4">
-            <p className="eyebrow">The company</p>
+            <p className="eyebrow">Why Tunnels exists</p>
             <h2 className="display-md mt-5 max-w-sm text-[1.7rem] leading-snug md:text-[2rem]">
-              An engineering partner, not a supplier of capacity.
+              A technology company, not a supplier of capacity.
             </h2>
             <p className="mt-5 max-w-xs text-sm leading-relaxed text-grey">
-              We are engaged for technical judgement as much as for delivery, and we stay accountable for
-              both.
+              We are engaged for engineering depth and technical judgement, and we stay accountable for the
+              systems that result.
             </p>
           </div>
           <div className="lg:col-span-7 lg:col-start-6">
             <p className="text-xl leading-relaxed tracking-[-0.01em] text-ink md:text-[1.55rem] md:leading-[1.5]">
-              Tunnels began from a simple observation: the hardest technology problems are rarely solved by
-              adding another supplier to the chain.
+              Tunnels Global began from a simple observation: the hardest technology problems are rarely
+              solved by adding another supplier to the chain, or another pair of hands to a team.
             </p>
             <p className="body-copy mt-6">
-              Organisations with complex systems need a partner who can hold both the architectural view and
-              the implementation detail: someone who can sit with a CTO on a strategy question in the morning
-              and review a migration plan with the engineering team in the afternoon.
+              Organisations whose operations depend on complex systems need engineers who hold both the
+              architectural view and the implementation detail: someone who can sit with a CTO on a strategy
+              question in the morning and review a migration plan with the engineering team in the
+              afternoon.
             </p>
             <p className="body-copy mt-4">
               We built the company around that combination. Our advisory work is done by engineers who still
               build. Our delivery work is shaped by people who understand commercial constraints. And our
               engagements are structured so that responsibility does not end at a document or a handover.
+            </p>
+            <p className="body-copy mt-4">
+              The problems we are interested in are the ones that determine how an organisation can operate
+              for years: systems that must become intelligent without becoming opaque, infrastructure that
+              must scale without becoming fragile, and software that must change without breaking what
+              already works. We pursue technological innovation where it makes a system more capable,
+              observable and dependable, not where it only makes a demonstration look impressive.
             </p>
 
             <div className="mt-10 grid gap-px border border-line bg-line sm:grid-cols-2">
@@ -200,18 +207,19 @@ export default function About() {
           <div>
             <p className="eyebrow">Mission</p>
             <p className="mt-5 font-display text-2xl leading-snug tracking-[-0.02em] md:text-[1.9rem]">
-              To help organisations design, build, modernise and operate the technology that moves them
-              forward.
+              To engineer intelligent, reliable technology systems that help organisations operate and
+              innovate with confidence.
             </p>
             <p className="mt-5 text-sm leading-relaxed text-grey">
-              Practical engineering, applied to the systems a business actually runs on.
+              Practical engineering, applied to the systems a business actually runs on: enterprise
+              software, intelligent systems and cloud infrastructure designed, built and operated to last.
             </p>
           </div>
           <div className="md:border-l md:border-line md:pl-16">
             <p className="eyebrow">Vision</p>
             <p className="mt-5 font-display text-2xl leading-snug tracking-[-0.02em] md:text-[1.9rem]">
-              A standard of enterprise engineering that is international in quality and not defined by where
-              the work is delivered from.
+              A global standard of enterprise engineering: intelligent systems that are dependable by
+              design, and a company whose work remains technically relevant as technology changes.
             </p>
             <p className="mt-5 text-sm leading-relaxed text-grey">
               Technical depth, clear accountability and long-term partnership, regardless of geography.

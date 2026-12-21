@@ -18,8 +18,8 @@ export default function Solutions() {
   return (
     <>
       <SEO
-        title="Solutions | Enterprise AI, Modernisation, Cloud, Integration & Reliability"
-        description="Six commercial solutions from Tunnels: enterprise AI implementation, systems modernisation, cloud platform transformation, systems integration, reliability and security, strategic engineering partnerships."
+        title="Engagements | Enterprise AI, Modernisation, Cloud, Integration & Reliability"
+        description="Six defined engagements from Tunnels Global: enterprise AI implementation, systems modernisation, cloud platform transformation, systems integration, reliability and security, strategic engineering partnerships."
         path="/solutions"
         structuredData={breadcrumbSchema([
           { name: "Home", path: "/" },
@@ -28,9 +28,9 @@ export default function Solutions() {
       />
 
       <PageHeader
-        eyebrow="Solutions"
+        eyebrow="Engagements"
         title="Engagements defined by the outcome, not the technology."
-        lede="Six ways organisations engage Tunnels. Each begins with a business problem, states how we approach it, and defines what the engagement should leave behind."
+        lede="Six ways organisations engage Tunnels Global. Each begins with a business problem, states how we approach it, and defines what the engagement should leave behind."
         crumbs={[{ label: "Solutions" }]}
         aside={
           <div className="border-l border-line pl-6">
@@ -52,7 +52,7 @@ export default function Solutions() {
         <div className="shell">
           <div className="flex items-center gap-4 border-b border-line py-4">
             <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-tunnels-red">
-              Lead commercial offerings first
+              Lead engagements first
             </p>
             <span className="h-px flex-1 bg-line" aria-hidden="true" />
           </div>
@@ -95,7 +95,7 @@ export default function Solutions() {
         <div className="shell">
           <div className="flex flex-col justify-between gap-4 border-t border-line pt-6 md:flex-row md:items-end">
             <div>
-              <p className="eyebrow">Commercial models</p>
+              <p className="eyebrow">Engagement models</p>
               <h2 className="display-md mt-4">How engagements are structured.</h2>
             </div>
             <p className="max-w-sm text-sm leading-relaxed text-grey">

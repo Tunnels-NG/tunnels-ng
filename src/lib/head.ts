@@ -63,7 +63,6 @@ export function buildHead({
   meta("property", "og:description", description);
   meta("property", "og:url", canonical);
   meta("property", "og:image", image);
-  meta("property", "og:locale", "en_GB");
 
   meta("name", "twitter:card", "summary_large_image");
   meta("name", "twitter:title", fullTitle);
@@ -74,7 +73,6 @@ export function buildHead({
     "@context": "https://schema.org",
     "@type": "Organization",
     name: SITE.name,
-    alternateName: SITE.operatingName,
     url: SITE.url,
     logo: `${SITE.url}/assets/brand/tunnels-logo.svg`,
     description: SITE.description,
@@ -82,11 +80,11 @@ export function buildHead({
     email: SITE.email,
     areaServed: "Worldwide",
     knowsAbout: [
-      "Enterprise AI implementation",
+      "Enterprise AI and intelligent systems",
       "Enterprise software engineering",
-      "Legacy system modernisation",
-      "Cloud infrastructure engineering",
-      "Kubernetes and platform engineering",
+      "Enterprise systems modernisation",
+      "Cloud and platform engineering",
+      "Kubernetes and infrastructure as code",
       "Enterprise systems integration",
       "Technology transformation",
       "Cybersecurity and reliability engineering",

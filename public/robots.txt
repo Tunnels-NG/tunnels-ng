@@ -4,4 +4,4 @@ Allow: /
 # Block nothing by default. Add private paths here if the site later
 # introduces authenticated or preview-only areas.
 
-Sitemap: https://tunnelsng.com/sitemap.xml
+Sitemap: https://tunnelsglobal.com/sitemap.xml

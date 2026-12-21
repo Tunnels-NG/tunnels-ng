@@ -89,7 +89,16 @@ export default function Home() {
   const otherSolutions = solutions.filter(
     (entry) => !(LEAD_SOLUTION_SLUGS as readonly string[]).includes(entry.slug),
   );
-  const isLeadService = (slug: string) => (LEAD_SERVICE_SLUGS as readonly string[]).includes(slug);
+  const leadServices = LEAD_SERVICE_SLUGS.map((slug) => services.find((entry) => entry.slug === slug)).filter(
+    (entry): entry is (typeof services)[number] => Boolean(entry),
+  );
+  const supportingServices = services.filter(
+    (entry) => !(LEAD_SERVICE_SLUGS as readonly string[]).includes(entry.slug),
+  );
+  const capabilityGroups = [
+    { label: "Primary capabilities", items: leadServices, tier: "Primary capability" },
+    { label: "Supporting capabilities", items: supportingServices, tier: "Supporting capability" },
+  ];
   const homeScenarios = homeScenarioSlugs
     .map((slug) => scenarios.find((entry) => entry.slug === slug))
     .filter((entry): entry is (typeof scenarios)[number] => Boolean(entry));
@@ -99,8 +108,8 @@ export default function Home() {
   return (
     <>
       <SEO
-        title="Tunnels Global | Enterprise technology and engineering"
-        description="Tunnels Global designs, builds, modernises and operates enterprise AI, software, cloud platforms and secure infrastructure for organisations with complex technology environments."
+        title="Tunnels Global | Engineering the future of intelligent systems"
+        description="Tunnels Global is a global technology and engineering company. We engineer enterprise software, intelligent systems, cloud infrastructure and advanced technology solutions for organisations with complex technology environments."
         path="/"
         structuredData={{
           "@context": "https://schema.org",
@@ -118,15 +127,15 @@ export default function Home() {
         <div className="shell">
           <SectionHeading
             label="The company"
-            title="An engineering partner for organisations whose technology has become central to how they operate."
+            title="A global technology and engineering company for organisations whose systems have become central to how they operate."
             link={{ label: "About Tunnels", href: "/about" }}
           />
 
           <div className="mt-12 grid gap-10 lg:grid-cols-12 lg:gap-12">
             <div className="lg:col-span-5">
               <p className="text-xl leading-relaxed tracking-[-0.01em] text-ink md:text-[1.6rem] md:leading-[1.45]">
-                Tunnels works across strategy, architecture, engineering and operations — so that difficult
-                technology problems are solved once, by people who stay accountable for the result.
+                Tunnels Global engineers enterprise software, intelligent systems, cloud infrastructure and
+                advanced technology solutions, and stays accountable for operating what it builds.
               </p>
             </div>
             <div className="space-y-5 lg:col-span-6 lg:col-start-7">
@@ -137,9 +146,8 @@ export default function Home() {
               </p>
               <p className="body-copy">
                 Our teams combine enterprise architecture, software engineering and infrastructure
-                capability in one engagement. That means the strategy is written by people who will
-                implement it, and the implementation is reviewed by people who understand the commercial
-                constraint.
+                capability in one engagement. Strategy is written by people who implement it, and
+                implementation is reviewed by people who understand the commercial constraint.
               </p>
               <p className="body-copy">
                 We work with mid-market and enterprise organisations internationally, with distributed teams
@@ -196,40 +204,50 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="mt-12 border-t border-line-dark">
-            {services.map((service, index) => (
-              <Reveal key={service.slug} delay={index * 60}>
-                <Link
-                  to={`/services/${service.slug}`}
-                  className="group grid gap-4 border-b border-line-dark py-7 transition-colors hover:bg-paper/[0.03] md:grid-cols-12 md:items-start md:gap-8 md:px-2"
-                >
-                  <span className="font-mono text-[10px] text-paper/30 md:col-span-1 md:pt-2">
-                    {service.number}
-                  </span>
-                  <div className="md:col-span-4">
-                    {isLeadService(service.slug) && (
-                      <span className="mb-2 inline-block font-mono text-[9px] uppercase tracking-[0.14em] text-tunnels-red">
-                        Primary focus
-                      </span>
-                    )}
-                    <h3 className="font-display text-2xl tracking-[-0.02em] text-paper transition-colors group-hover:text-tunnels-red md:text-[1.7rem]">
-                      {service.name}
-                    </h3>
-                  </div>
-                  <p className="max-w-xl text-sm leading-relaxed text-paper/55 md:col-span-5">
-                    {service.summary}
+          <div className="mt-12">
+            {capabilityGroups.map((group) => (
+              <div key={group.label} className="mb-12 last:mb-0">
+                <div className="flex items-center gap-4 border-t border-line-dark pt-5">
+                  <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-tunnels-red">
+                    {group.label}
                   </p>
-                  <div className="flex items-center justify-between md:col-span-2 md:justify-end">
-                    <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-paper/35">
-                      {service.capabilities.length} capabilities
-                    </span>
-                    <ArrowUpRight
-                      className="ml-4 h-5 w-5 text-paper/40 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-tunnels-red"
-                      aria-hidden="true"
-                    />
-                  </div>
-                </Link>
-              </Reveal>
+                  <span className="h-px flex-1 bg-line-dark" aria-hidden="true" />
+                </div>
+                <div className="mt-2 border-t border-line-dark">
+                  {group.items.map((service, index) => (
+                    <Reveal key={service.slug} delay={index * 60}>
+                      <Link
+                        to={`/services/${service.slug}`}
+                        className="group grid gap-4 border-b border-line-dark py-7 transition-colors hover:bg-paper/[0.03] md:grid-cols-12 md:items-start md:gap-8 md:px-2"
+                      >
+                        <span className="font-mono text-[10px] text-paper/30 md:col-span-1 md:pt-2">
+                          {service.number}
+                        </span>
+                        <div className="md:col-span-4">
+                          <span className="mb-2 inline-block font-mono text-[9px] uppercase tracking-[0.14em] text-paper/35">
+                            {group.tier}
+                          </span>
+                          <h3 className="font-display text-2xl tracking-[-0.02em] text-paper transition-colors group-hover:text-tunnels-red md:text-[1.7rem]">
+                            {service.name}
+                          </h3>
+                        </div>
+                        <p className="max-w-xl text-sm leading-relaxed text-paper/55 md:col-span-5">
+                          {service.summary}
+                        </p>
+                        <div className="flex items-center justify-between md:col-span-2 md:justify-end">
+                          <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-paper/35">
+                            {service.capabilities.length} capabilities
+                          </span>
+                          <ArrowUpRight
+                            className="ml-4 h-5 w-5 text-paper/40 transition-all group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-tunnels-red"
+                            aria-hidden="true"
+                          />
+                        </div>
+                      </Link>
+                    </Reveal>
+                  ))}
+                </div>
+              </div>
             ))}
           </div>
         </div>
@@ -273,15 +291,15 @@ export default function Home() {
       <section className="border-y border-line bg-paper-deep py-16 md:py-24">
         <div className="shell">
           <SectionHeading
-            label="Commercial solutions"
+            label="Engagements"
             title="Defined engagements, built around an outcome."
-            copy="Each solution has a stated problem, a delivery approach and a clear engagement shape. Scope is agreed before work starts."
-            link={{ label: "Explore solutions", href: "/solutions" }}
+            copy="Each engagement has a stated problem, an engineering approach and a clear shape. Scope is agreed before work starts."
+            link={{ label: "Explore engagements", href: "/solutions" }}
           />
 
           <div className="mt-10 flex items-center justify-between gap-4">
             <p className="font-mono text-[10px] uppercase tracking-[0.14em] text-tunnels-red">
-              Lead commercial offerings
+              Lead engagements
             </p>
             <span className="hidden h-px flex-1 bg-line md:block" aria-hidden="true" />
           </div>
@@ -345,7 +363,7 @@ export default function Home() {
             label="Engineering challenges"
             title="Problems We Are Equipped to Solve"
             copy="Explore how we approach complex engineering challenges across enterprise systems, intelligent technologies and cloud infrastructure."
-            link={{ label: "All scenarios", href: "/engineering-scenarios" }}
+            link={{ label: "All challenges", href: "/engineering-scenarios" }}
           />
 
           <div className="mt-12 grid gap-px border border-line bg-line lg:grid-cols-3">

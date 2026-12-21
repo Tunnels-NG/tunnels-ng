@@ -1,25 +1,25 @@
 /**
  * Central site configuration.
  *
- * Production domain: confirmed as TunnelsNG.com for this build. Override at
- * deploy time with VITE_SITE_URL if the canonical host changes.
+ * Production domain: TunnelsGlobal.com. Override at deploy time with
+ * VITE_SITE_URL if the canonical host changes.
  */
 const env = import.meta.env;
 
 export const SITE = {
   name: "Tunnels Global",
   shortName: "Tunnels",
-  operatingName: "TunnelsNG",
   legalName: "Tunnels Global",
-  url: (env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, "") || "https://tunnelsng.com",
+  url: (env.VITE_SITE_URL as string | undefined)?.replace(/\/$/, "") || "https://tunnelsglobal.com",
   founded: "2018",
-  tagline: "Engineering the systems behind business transformation.",
+  tagline: "Engineering the future of intelligent systems.",
   description:
-    "Tunnels Global is an enterprise technology and engineering company. We design, build, modernise and operate intelligent systems, software, cloud platforms and secure infrastructure.",
-  email: (env.VITE_CONTACT_EMAIL as string | undefined) || "hello@tunnelsng.com",
-  linkedin: "https://www.linkedin.com/company/tunnelsng",
+    "Tunnels Global is a global technology and engineering company. We engineer enterprise software, intelligent systems, cloud infrastructure and advanced technology solutions, and operate the systems organisations depend on.",
+  email: (env.VITE_CONTACT_EMAIL as string | undefined) || "hello@tunnelsglobal.com",
+  /** Confirm this company page exists before launch; the former handle was tunnelsng. */
+  linkedin: "https://www.linkedin.com/company/tunnelsglobal",
   /** Public profiles used in Organization structured data and the footer. */
-  socialLinks: [{ label: "LinkedIn", href: "https://www.linkedin.com/company/tunnelsng" }],
+  socialLinks: [{ label: "LinkedIn", href: "https://www.linkedin.com/company/tunnelsglobal" }],
   /** Operational commitment stated on the enquiry form. Change only if it can be met. */
   responseTime: "two business days",
   enquiryEndpoint: (env.VITE_CONTACT_ENDPOINT as string | undefined) || "",

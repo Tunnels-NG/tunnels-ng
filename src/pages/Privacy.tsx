@@ -25,7 +25,7 @@ const sections: PrivacySection[] = [
       `Registered office: ${companyAddress.line1}, ${companyAddress.city}, ${companyAddress.country}, ${companyAddress.postcode}.`,
     ],
     list: [
-      "Privacy and data protection contact: hello@tunnelsng.com",
+      `Privacy and data protection contact: ${SITE.email}`,
       "Company registration number: not published here. It is awaiting confirmation and will be added once verified.",
     ],
   },

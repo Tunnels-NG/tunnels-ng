@@ -10,8 +10,6 @@ import SolutionDetail from "./pages/SolutionDetail";
 import EngineeringScenarios from "./pages/EngineeringScenarios";
 import ScenarioDetail from "./pages/ScenarioDetail";
 import Industries from "./pages/Industries";
-import CaseStudies from "./pages/CaseStudies";
-import CaseStudyDetail from "./pages/CaseStudyDetail";
 import EngineeringApproach from "./pages/EngineeringApproach";
 import EngagementModels from "./pages/EngagementModels";
 import Insights from "./pages/Insights";
@@ -35,8 +33,9 @@ export const AppRoutes = () => (
       <Route path="/engineering-scenarios" element={<EngineeringScenarios />} />
       <Route path="/engineering-scenarios/:slug" element={<ScenarioDetail />} />
       <Route path="/industries" element={<Industries />} />
-      <Route path="/case-studies" element={<CaseStudies />} />
-      <Route path="/case-studies/:slug" element={<CaseStudyDetail />} />
+      {/* The former case studies section is retired; old links continue to Challenges. */}
+      <Route path="/case-studies" element={<Navigate to="/engineering-scenarios" replace />} />
+      <Route path="/case-studies/*" element={<Navigate to="/engineering-scenarios" replace />} />
       <Route path="/engineering-approach" element={<EngineeringApproach />} />
       <Route path="/engagement-models" element={<EngagementModels />} />
       <Route path="/insights" element={<Insights />} />

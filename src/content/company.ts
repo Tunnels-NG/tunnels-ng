@@ -40,7 +40,7 @@ export const companyAddress = {
 };
 
 export const operatingModel =
-  "Tunnels works as a distributed team: engineering, technical leadership and client collaboration are coordinated across locations and time zones, with synchronous time reserved for decisions and written records kept for everything else. The company's registered office is in Leicester, England.";
+  "Tunnels works as a distributed team: engineering, technical leadership and client collaboration are coordinated across locations and time zones, with synchronous time reserved for decisions and written records kept for everything else.";
 
 export interface TimelineEntry {
   period: string;

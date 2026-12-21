@@ -19,11 +19,11 @@ export const services: ServiceDivision[] = [
   {
     slug: "ai-intelligent-systems",
     number: "01",
-    name: "AI & Intelligent Systems",
+    name: "Enterprise AI & Intelligent Systems",
     shortName: "AI & Intelligent Systems",
     tagline: "Move AI from experimentation into operational systems.",
     summary:
-      "Enterprise AI implementation, intelligent workflows and private knowledge systems that are secure, integrated and accountable.",
+      "Enterprise AI systems, intelligent workflows and private knowledge systems engineered for production: models integrated with business data, governed by clear rules and measured for quality.",
     message:
       "We move AI beyond experimentation into practical business operations.",
     intro: [
@@ -102,11 +102,11 @@ export const services: ServiceDivision[] = [
   {
     slug: "enterprise-software",
     number: "02",
-    name: "Enterprise Software & Systems Engineering",
+    name: "Enterprise Software & Systems Modernisation",
     shortName: "Enterprise Software",
     tagline: "Software systems businesses can depend on and scale.",
     summary:
-      "Enterprise applications, APIs and distributed systems engineered for long-term maintainability rather than short-term delivery.",
+      "Enterprise applications, APIs and distributed systems engineered for long-term maintainability, and legacy estates modernised without a big-bang rewrite.",
     message:
       "We engineer software systems that businesses can depend on and scale.",
     intro: [
@@ -185,11 +185,11 @@ export const services: ServiceDivision[] = [
   {
     slug: "cloud-platform-infrastructure",
     number: "03",
-    name: "Cloud, Platform & Infrastructure Engineering",
+    name: "Cloud & Platform Engineering",
     shortName: "Cloud & Platform",
     tagline: "Infrastructure that keeps modern businesses running.",
     summary:
-      "AWS, Azure and Google Cloud engineering, Kubernetes platforms, infrastructure as code, DevOps and observability.",
+      "Cloud platforms on AWS, Azure and Google Cloud, Kubernetes, infrastructure as code, delivery pipelines and observability, engineered for scale, security and cost visibility.",
     message:
       "We build the infrastructure that keeps modern businesses running.",
     intro: [
@@ -380,8 +380,8 @@ export const services: ServiceDivision[] = [
         body: "Independent assessment of code, infrastructure, team and risk for investment, acquisition or partnership decisions.",
       },
       {
-        title: "Engineering team augmentation",
-        body: "Senior engineers who raise delivery capability rather than adding headcount without leverage.",
+        title: "Embedded engineering capability",
+        body: "Senior engineers who raise delivery capability and leave the system documented and owned inside the organisation.",
       },
       {
         title: "Architecture assessments",
